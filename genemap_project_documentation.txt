@@ -1,0 +1,182 @@
+Name : Manas Dange
+
+Cohort : ELON MUSK
+
+Roll Number : 150096724122
+
+Case study number : 73
+
+
+GeneMap Biotech – Genomics Testing Startup Project Documentation
+
+1.  Project Objective The goal of this project is to evaluate the
+    financial and operational feasibility of launching a genomics
+    testing startup called GeneMap Biotech. The analysis focuses on
+    estimating revenue, calculating net benefit, simulating demand
+    growth, and understanding how genomic data systems would function in
+    practice.
+
+------------------------------------------------------------------------
+
+2.  Business and Financial Analysis
+
+Initial Investment The startup requires an investment of ₹4 Crores
+(₹40,000,000). This investment covers: - DNA sequencing machines -
+Bioinformatics software - Secure data storage systems - Laboratory
+infrastructure
+
+Operational Assumptions The model uses the following baseline
+assumptions: - Base Annual Customers: 2000 - Average Price per Test:
+₹15,000
+
+Baseline Revenue Calculation Formula: Baseline Revenue = Customers ×
+Price per Test
+
+Calculation: 2000 × 15000 = ₹30,000,000 (₹3 Crores)
+
+Growth Scenario The case study specifies: - Customer adoption increases
+by 50% - Operational efficiency improves by 30%
+
+New Customer Volume Formula: New Customers = Base Customers × (1 +
+Growth Rate)
+
+Calculation: 2000 × 1.5 = 3000 customers
+
+Projected Revenue Formula: Projected Revenue = New Customers × Price
+
+Calculation: 3000 × 15000 = ₹45,000,000 (₹4.5 Crores)
+
+Net Benefit Calculation Formula: Net Benefit = Total Revenue –
+Investment
+
+Calculation: ₹45,000,000 – ₹40,000,000 = ₹5,000,000
+
+Net Benefit = ₹50 Lakhs
+
+Conclusion The business becomes profitable after growth but the profit
+margin is relatively small in the early stage.
+
+------------------------------------------------------------------------
+
+3.  Scenario Analysis Using Tables and Charts
+
+To better understand the business model, several analytical tables and
+charts were created.
+
+Revenue Scenario Analysis This table simulates different customer
+adoption levels.
+
+Adoption Growth Levels Tested: - 0% - 20% - 50% - 80%
+
+For each scenario: Customers = Base Customers × (1 + Growth) Revenue =
+Customers × Price
+
+This allows us to understand how revenue scales with demand.
+
+Revenue vs Adoption Chart A line chart was used to visualize how revenue
+increases with adoption growth.
+
+Insight: Genomics testing businesses are highly dependent on customer
+volume.
+
+------------------------------------------------------------------------
+
+4.  Financial Outcome Analysis
+
+A financial summary table compares key values: - Baseline Revenue -
+Projected Revenue - Initial Investment - Net Benefit
+
+Baseline Revenue: ₹3 Crores Projected Revenue: ₹4.5 Crores Investment:
+₹4 Crores Net Benefit: ₹50 Lakhs
+
+A bar chart compares revenue and investment to visually demonstrate
+profitability.
+
+Insight: Revenue surpasses investment only after growth occurs.
+
+------------------------------------------------------------------------
+
+5.  Break-even Analysis
+
+Break-even analysis determines how many tests must be sold to recover
+the initial investment.
+
+Formula: Break-even Tests = Investment / Price per Test
+
+Calculation: ₹40,000,000 / ₹15,000 ≈ 2667 tests
+
+Expected Customers (Year 2): 3000
+
+Surplus Customers: 3000 – 2667 = 333
+
+Insight: The startup operates slightly above break-even, which indicates
+moderate financial risk.
+
+------------------------------------------------------------------------
+
+6.  Technical and Data Analysis
+
+Types of Data Stored in the Genomics System
+
+Genomic Data - DNA sequence files - Genetic mutations (SNP variants) -
+Disease risk markers - Ancestry markers
+
+Patient Data - Demographic information - Medical history - Lifestyle
+factors - Consent records
+
+Operational Data - Lab processing time - Sequencing machine
+performance - Report generation time
+
+Security Requirements Genetic data must be protected using: -
+encryption - anonymization - secure cloud storage - strict access
+controls
+
+------------------------------------------------------------------------
+
+7.  Synthetic Data Simulation
+
+To simulate operations, synthetic datasets can be generated.
+
+Example fields: - Patient ID - Age - Test Type - Genetic Risk Score -
+Processing Time - Revenue per Test
+
+Using Python or Excel random functions, synthetic data can simulate: -
+demand fluctuations - lab processing delays - revenue patterns
+
+This helps evaluate system performance before real deployment.
+
+------------------------------------------------------------------------
+
+8.  Business Impact
+
+Preventive Healthcare Genomic testing enables early detection of
+diseases such as: - cancer - diabetes - heart disease
+
+Personalized Medicine Doctors can customize treatments based on genetic
+information.
+
+Long-term Patient Outcomes Early diagnosis improves survival rates and
+reduces healthcare costs.
+
+------------------------------------------------------------------------
+
+9.  Final Recommendation
+
+Based on the financial and operational analysis:
+
+Advantages - Growing demand for personalized medicine - Break-even
+achievable within early operational stages - Revenue increases
+significantly with adoption growth
+
+Risks - High upfront investment - Dependence on customer adoption -
+Narrow profit margin in early stage
+
+Recommendation GeneMap Biotech should proceed with launching the
+genomics testing service, but with a strategic rollout.
+
+Suggested strategy: - Begin with partnerships with hospitals and
+diagnostic labs - Focus on high-demand genetic risk tests - Gradually
+expand to direct-to-consumer testing
+
+This approach reduces risk while allowing the company to scale
+gradually.
